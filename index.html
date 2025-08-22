@@ -11,8 +11,10 @@
     <!--Image src-->
     <img src="image/Luther.jpg"
     height="150">
+
     <!--song title-->
     <h1>Luther</h1>
+
      <!--song artists-->
     <h5>Kendrick Lamar, SZA, Marvin Gaye, Sounwave, Sam Dew, INK</h5>
 
@@ -27,6 +29,9 @@
     <audio controls>
         <source src="song/Kendrick Lamar - luther (Official Audio).mp3"> 
     </audio>
+
+    <br><br>
+    <button onclick="rateSong()">Rate the song!</button>
     
     <!--song lyrics-->
     <pre> 
@@ -84,5 +89,22 @@ I know you're comin' for
 (Anything)
 (If this world were mine)
 
+<script>
+    function rateSong() {
+        let rating = prompt("Rate the song from 1 to 5 ⭐");
+        
+        if (rating >= 1 && rating <= 5) {
+            if (rating <=2){
+                alert ("Awww, shucks! You gave this song a rating of " + rating + "⭐")
+            }  else if (rating == 3 ){
+                alert ("Thank you! You rated the song a " + rating + "⭐!")
+            } else if (rating == 4){
+                alert ("Amazing! You rated the song a " + rating + "⭐!")
+            } else if (rating == 5){
+                 alert ("Perfect!!! Glad you've enjoyed the song!")
+            }
+        }
+    }
+</script>
 </body>
 </html>
